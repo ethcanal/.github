@@ -1,25 +1,37 @@
-## Hi there 👋 🇵🇦 🌐
+# ETH Canal
 
-# ETH Canal - Panamá's Ethereum Ecosystem
+## Ethereum, put to work.
 
-Welcome to the ETH Canal! We're a vibrant community of Open Source Developers dedicated to fostering the Ethereum ecosystem in Panamá. Here you'll find a vast array of projects, from robust libraries for smart contract development to full-stack starter projects, to resources and tools for Ethereum developers. Dive in and join us on this incredible Web3 journey!
+ETH Canal is a year-round business and community network rooted in Panama and open to the world. We connect builders, businesses, institutions and communities across LATAM, the Americas and the global Ethereum ecosystem.
 
-## Some Projects of interest and may want to contribue to
-Take a sneak peek at some of our top projects! We're confident that no matter what your Ethereum development needs may be, you'll find a project that suits you here.
+We help people find relevant expertise, explore practical applications and build relationships that continue beyond an event. Developers belong alongside the people working in law, accounting, compliance, banking, investment and operations: useful technology takes more than code.
 
+## Explore the network
 
-## Get Involved!
-We invite you to participate. Whether you're a developer, designer, or just enthusiastic about the blockchain space, there's always room for you here in ETH Canal.
+- **[News and perspectives](https://www.ethcanal.xyz/updates):** curated Ethereum developments, emerging technology and the people putting it to work.
+- **[Resources](https://www.ethcanal.xyz/resources):** practical guidance, research, tools and links to ecosystem opportunities.
+- **[Programs and recordings](https://www.ethcanal.xyz/events):** conversations, learning and collaboration around real operating needs.
+- **[The ecosystem](https://www.ethcanal.xyz/ecosystem):** discover organizations and ways to participate in the network.
+- **[Membership](https://www.ethcanal.xyz/membership):** ways for individuals and teams to learn, contribute and build useful business relationships throughout the year.
 
-Remember, Open Source is all about collaboration. So, let's collaborate and build a better Ethereum ecosystem together. Join us in this grand endeavor to build the future of Web3. The Canal is open, jump in!
+Our website is available in [English](https://www.ethcanal.xyz/), [Spanish](https://www.ethcanal.xyz/es) and [Brazilian Portuguese](https://www.ethcanal.xyz/pt-br).
 
-<!--
+## What brings us together
 
-**Here are some ideas to get you started:**
+Start with a real need. Explore how Ethereum can help with payments and settlement, assets and records, identity and trust, or useful applications built on open infrastructure. Share what works, examine the trade-offs and find collaborators for the next step.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Panama is our coordination point, connecting people and perspectives across regions. Participation is international; you do not need to be based in Panama to join the conversation.
+
+## Coming soon: the ETH Canal member agent
+
+We’re planning a paid-member benefit to help members explore ETH Canal’s curated knowledge, follow relevant Ethereum developments, and discover people and companies with shared interests. ETH Canal will review and maintain the knowledge base, including contributions members choose to share.
+
+Discovery will respect profile visibility, and introductions will depend on mutual consent. The agent is not available yet. Availability, eligible plans and usage allowances will be announced on the [membership page](https://www.ethcanal.xyz/membership#member-agent).
+
+## Get involved
+
+Bring a question, a project, your expertise or a specific collaboration need. Developers and open-source contributors are welcome, as are the people helping turn technical possibilities into working services.
+
+[Explore membership](https://www.ethcanal.xyz/membership) · [Propose a talk](https://www.ethcanal.xyz/submit-a-talk) · [Discuss a partnership](https://www.ethcanal.xyz/partners#partner-interest)
+
+[Website](https://www.ethcanal.xyz/) · [X](https://x.com/ethcanal) · [LinkedIn](https://www.linkedin.com/company/eth-canal) · [Telegram](https://telegram.me/ETHCanal)
