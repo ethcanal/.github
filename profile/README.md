@@ -22,11 +22,11 @@ Start with a real need. Explore how Ethereum can help with payments and settleme
 
 Panama is our coordination point, connecting people and perspectives across regions. Participation is international; you do not need to be based in Panama to join the conversation.
 
-## Coming soon: the ETH Canal member agent
+## Ask ETH Canal
 
-We’re planning a paid-member benefit to help members explore ETH Canal’s curated knowledge, follow relevant Ethereum developments, and discover people and companies with shared interests. ETH Canal will review and maintain the knowledge base, including contributions members choose to share.
+ETH Canal builds and maintains [Ask ETH Canal](https://www.ethcanal.xyz/updates#ecosystem-guide). Ask about the latest news, programs or ecosystem resources in English, Spanish or Brazilian Portuguese. Each answer links to the published sources behind it.
 
-Discovery will respect profile visibility, and introductions will depend on mutual consent. The agent is not available yet. Availability, eligible plans and usage allowances will be announced on the [membership page](https://www.ethcanal.xyz/membership#member-agent).
+Paid members can [request a research briefing](https://www.ethcanal.xyz/account/membership#ecosystem-guide) that draws on a wider news archive to help prepare for a meeting or explore a market.
 
 ## Get involved
 
